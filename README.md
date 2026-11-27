@@ -26,7 +26,7 @@ Add the dependency to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/vbmobile/AMADocModel")
+    .package(url: "https://github.com/vbmobile/AMADocModel", .upToNextMinor(from: "4.3.0"))
 ]
 ```
 
